@@ -1,19 +1,21 @@
-# Integración continua:
+## Integración continua:
+ - Es integrar cambios en el código de manera periódica y automatizada que permite detectar errores
 ***
 
-# Backlog del producto:
+## Backlog del producto:
+ - 
 ***
 
 
-# Estimación:
+## Estimación:
 ***
 
-# Control de versiones:
+## Control de versiones:
 ***
 
-# Criterios de aceptación:
+## Criterios de aceptación:
 ***
 
-# Users Stories:
+## Users Stories:
 ***
 
