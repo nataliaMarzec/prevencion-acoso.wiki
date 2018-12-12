@@ -1,2 +1,2 @@
 ### Users stories:
- En estas se escriben las historia de los usuarios, o sea, representa la necesidad del usuario que a posteriori se verá explayada en la aplicación que usará. Estas pueden tener asignado un "valor del cliente"(es representa cual es la prioridad más inmediata) y "history point"(que es la estimación).
+ En estas se escriben las historia de los usuarios, o sea, representa la necesidad del usuario que a posteriori se verá explayada en la aplicación que usará. Estas pueden tener asignado un "valor del cliente"(representa el orden el cual indicará prioridad de codificación más inmediata a ser resuelta) y "history point"(que es la estimación que indica el grado de dificultad que contiene el código).
