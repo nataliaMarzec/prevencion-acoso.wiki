@@ -34,7 +34,7 @@ En el proyecto se crean cuando se crean las issues en la descripción de waffle.
 ***
 
 ### Estimación:
- Es un valor que otorga un orden en la planificación del código ya que permite tener una noción del grado de dificultad que representa cada user story, esto nos permite programar organizadamente.
+ Es un valor que otorga un orden en la planificación del código ya que permite tener una noción del grado de dificultad que representa cada user story, esto nos permite programar organizadamente.Si es muy alto el valor de la estimación entonces deberá fraccionarse la tarea en más partes.
  En este proyecto se estipula la estimación a través de valores de tipo Fibonnacci que se seleccionan en la configuración _Size/estimate_ en Waffle.io
 
 ***
