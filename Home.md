@@ -3,5 +3,11 @@
 
 ***
 
+### Backlog producto:
+ Son todas las tareas que se desean llevar a cabo explayadas y visualizadas a modo de users stories. Estas tareas pueden comenzar a realizarse en las iteraciones ,que enmarcan las tareas en desarrollo ,y donde pueden particionarse en más tareas
+
+
+***
+
 
 
