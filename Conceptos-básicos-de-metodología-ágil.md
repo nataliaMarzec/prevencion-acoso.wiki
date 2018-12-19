@@ -41,14 +41,13 @@ En el proyecto se crean cuando se crean las issues en la descripción de waffle.
 
 ### Users stories:
  En estas se escriben las historia de los usuarios, o sea, representa la necesidad del usuario que a posteriori se verá explayada en la aplicación que usará. Estas pueden tener asignado un "valor del cliente" (representa el orden el cual indicará prioridad de codificación más inmediata a ser resuelta) y "history point"(que es la estimación que indica el grado de dificultad que contiene el código).Como puede verse en [waffle](https://waffle.io/nataliaMarzec/prevencion-acoso).
- Es decir, se representan las tareas con las usersStories, se crea una rama con el mismo número de issue,luego se coloca en el backlog y se asigna un desarrollador(en el caso que participen más de una persona) que se encargará de la codificación de la misma. Una vez codificada en el proyecto y después de haber actualizado el mismo se agregan, commitean y pushean. Una vez pusheado se crea un pull resquest y una vez revisada y aprobada se podrá se mergeará y cerrara la issue.
- Cuando se pushee el build de Travis validará este código con mvn test.
+ Es decir, se representan las tareas con las usersStories, se crea una rama con el mismo número de issue,luego se coloca en el backlog y se asigna un desarrollador(en el caso que participen más de una persona) que se encargará de la codificación de la misma. Una vez codificada en el proyecto y después de haber actualizado el mismo se agregan, commitean y pushean. Una vez pusheado se crea un pull resquest y una vez revisada y aprobada se mergeará y cerrará la issue.
+ Cuando se pushee se correrá un build de Travis que validará este código con mvn test.
 
 ***
 
-Conclusión:
-El crear un archivo .travis.yml  y probar con _mvn test_ los cambios que se hicieron en el proyecto podrán visualizarse:[Ver aquí](https://travis-ci.org/nataliaMarzec/prevencion-acoso)
-Y también de ser un build con etiqueta "passing" poder seguir agregando código.
+### Conclusión:
+El crear un archivo .travis.yml  y probar con _mvn test_ los cambios que se hicieron en el proyecto podrán visualizarse:[Ver aquí](https://travis-ci.org/nataliaMarzec/prevencion-acoso) .Y también de ser un build con etiqueta "passing" poder seguir agregando código.
 También el usuario que quiera clonar el proyecto puede verificar según el estado de la imagen build si es propicio hacerlo o no.
 En Waffle.io se enlaza con GitHub cuando agregas el proyecto al primero y luego a partir de la creación de issues las tareas se reparten y recorren una serie de columnas desde el Inbox hasta el Done (según modelo seleccionado).A partir de allí cada vez que se mergee podremos dar por cerrada una tarea y comenzar con otra seleccionada del backlog la cual ingresará a la iteración y asi sucesivamente hasta la finalización del proyecto.
 
