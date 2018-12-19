@@ -1,5 +1,5 @@
 ### Integración continua:
-- Es integrar cambios en el código de manera periódica y automatizada permitiendo detectar errores. Una herramienta de integración continua es Travis CI que muestra los cambios automáticamente del código y en el caso de tener un error se ve en el build . Travis se incorpora creando un archivo .travis.yml dentro del proyecto.En waffle.io cada vez que pusheamos los cambios se fusionarán en el proyecto una vez revisados y aprobados.
+ Es integrar cambios en el código de manera periódica y automatizada permitiendo detectar errores. Una herramienta de integración continua es Travis CI que muestra los cambios automáticamente del código y en el caso de tener un error se ve en el build . Travis se incorpora creando un archivo .travis.yml dentro del proyecto.En waffle.io cada vez que pusheamos los cambios se fusionarán en el proyecto una vez revisados y aprobados.
 
 ***
 
@@ -32,9 +32,14 @@ En el proyecto se crean cuando se crean las issues.
 ***
 
 ### Estimación:
+
  Es un valor que otorga un orden en la planificación del código ya que permite tener una noción del grado de dificultad que representa cada user story, esto nos permite programar organizadamente.
  En este proyecto se estipula la estimación a través de valores de tipo Fibonnacci que se seleccionan en la configuración _Size/estimate_ 
 
+***
+
+### Users stories:
+ En estas se escriben las historia de los usuarios, o sea, representa la necesidad del usuario que a posteriori se verá explayada en la aplicación que usará. Estas pueden tener asignado un "valor del cliente"(representa el orden el cual indicará prioridad de codificación más inmediata a ser resuelta) y "history point"(que es la estimación que indica el grado de dificultad que contiene el código).
 
 
 ***
