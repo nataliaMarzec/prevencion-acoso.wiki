@@ -6,7 +6,7 @@
 
 ### Backlog producto:
  Son todas las tareas que se desean llevar a cabo explayadas y visualizadas a modo de users stories. Estas tareas pueden comenzar a realizarse en las iteraciones ,que enmarcan las tareas en desarrollo ,y donde pueden particionarse en más tareas.
- En waffle.io aparece como una columna que se va que tiene las tareas a elegir que van a ser agregadas luego en la próxima integración. En el proyecto visualizarse también en el README.md y permitirá ver las cantidad de issues que hay en el backlog.
+ En waffle.io aparece como una columna que tiene las tareas a elegir que van a ser agregadas luego en la próxima iteración. En el proyecto puede visualizarse también en el README.md y permitirá ver las cantidad de issues que hay en el backlog.
 
 ***
 
@@ -24,11 +24,12 @@
  `git push`
  `git log`
 
+Acá se crea el proyecto con su backlog y sus issues,la wiki ,etc. Puede visualizarse el estado se waffle.io y travis.
 ***
 
 ### Criterios de aceptación:
  Son los requerimientos básicos que deben cumplirse para definir la historia del usuario.
-En el proyecto se crean cuando se crean las issues en la descripción de waffle.io o desde GitHub ir a NewIssue y agregarlos en la descripción. El código debe "acatar" estos requerimientos como punto de referencia para dar por terminada una tarea.
+En el proyecto se crean cuando se crean las issues en la descripción de waffle.io o desde GitHub ->Ir a NewIssue y agregarlos en la descripción. El código del proyecto debe "acatar" estos requerimientos como punto de referencia para dar por terminada una tarea.
 
 ***
 
@@ -44,6 +45,7 @@ En el proyecto se crean cuando se crean las issues en la descripción de waffle.
  Cuando se pushee el build de Travis validará este código con mvn test.
 
 ***
+
 Conclusión:
 El crear un archivo .travis.yml  y probar con _mvn test_ los cambios que se hicieron en el proyecto podrán visualizarse:[Ver aquí](https://travis-ci.org/nataliaMarzec/prevencion-acoso)
 Y también de ser un build con etiqueta "passing" poder seguir agregando código.
