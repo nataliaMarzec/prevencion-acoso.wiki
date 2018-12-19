@@ -50,7 +50,7 @@ En el proyecto se crean cuando se crean las issues en la descripción de waffle.
 El crear un archivo .travis.yml  y probar con _mvn test_ los cambios que se hicieron en el proyecto podrán visualizarse:[Ver aquí](https://travis-ci.org/nataliaMarzec/prevencion-acoso) .Y también de ser un build con etiqueta "passing" poder seguir agregando código.
 También el usuario que quiera clonar el proyecto puede verificar según el estado de la imagen build si es propicio hacerlo o no.
 En Waffle.io se enlaza con GitHub cuando agregas el proyecto al primero y luego a partir de la creación de issues las tareas se reparten y recorren una serie de columnas desde el Inbox hasta el Done (según modelo seleccionado).A partir de allí cada vez que se mergee podremos dar por cerrada una tarea y comenzar con otra seleccionada del backlog la cual ingresará a la iteración y asi sucesivamente hasta la finalización del proyecto.
-
+En este proyecto en particular todos los cambios se agregan directamente al master.
 
 ***
 
